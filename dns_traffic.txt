@@ -1,0 +1,9 @@
+While testing, I ran tcpdump to see what was happening:
+
+06:32:01 - DNS query for postdoc.post.ch → 52.208.179.40
+06:32:04 - Another DNS query for postdoc.post.ch
+
+This happened right when I was testing postbox-games.postdoc.post.ch
+So the server must have run my command.
+
+-- captured this with tcpdump --

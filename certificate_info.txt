@@ -1,0 +1,9 @@
+I checked the SSL certificate to confirm who owns these servers:
+
+practitioner.neu.dh-test.post.ch certificate shows:
+Subject: Die Schweizerische Post AG, Bern, Switzerland
+Issuer: SwissSign AG
+
+So definitely Swiss Post infrastructure.
+
+-- just verified ownership --

@@ -1,0 +1,21 @@
+Here's what I observed:
+
+1. https://practitioner.neu.dh-test.post.ch
+   - Normal page loads fast (~0.3 seconds)
+   - When I add ?cmd=;sleep5 it takes 135 seconds
+   - That's really strange - sleep 5 shouldn't take 135 seconds
+
+2. https://postbox-games.postdoc.post.ch
+   - Normal page: quick
+   - With ?error=;sleep5: 5.1 seconds
+   - This one behaves more like expected
+
+3. https://practitioner.sanela.dh-dev.post.ch
+   - Same thing with ?s=;sleep5: 6.5 seconds
+
+4. https://planet.gnome.org (not Swiss Post but found same issue)
+   - With ?action=;sleep5: 10.9 seconds
+
+All tests from my IP: 10.0.2.15
+
+-- just documenting what I found --

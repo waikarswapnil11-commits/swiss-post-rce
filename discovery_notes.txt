@@ -1,0 +1,17 @@
+Date: Mon Feb 23 07:23:58 AM IST 2026
+Time: around 6:30 AM
+Location: home lab
+
+I was doing some testing on Swiss Post websites this morning
+and noticed something odd. When I added certain parameters,
+the pages took way too long to load.
+
+At first I thought it was just slow internet, but then I
+realized the delay only happened when I used specific words
+like "sleep" or "ping" in the URL.
+
+I'm not an expert, but this seems like a security issue.
+
+My IP address is 10.0.2.15 - that's where all my tests came from.
+
+-- found this by accident, just testing things --
